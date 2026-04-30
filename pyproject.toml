@@ -1,0 +1,14 @@
+[project]
+name = "single-agent-from-scratch"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.136.1",
+    "litellm>=1.83.0",
+    "llvmlite>=0.47.0",
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "pydantic>=2.13.3",
+]
